@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: SI Notification Bridge
- * Plugin URI:  https://shahinurislam.com
- * Description: Premium notification bridge for SI Insights and SI Commerce with Telegram and Slack integration.
+ * Plugin URI:  https://plugins.shahinurislam.com/si-notification-bridge
+ * Description: Premium notification bridge for your website or any Commerce with Telegram and Slack integration.
  * Version:     2.2.0
  * Requires at least: 6.8
  * Requires PHP: 8.3
